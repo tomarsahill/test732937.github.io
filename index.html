@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e0a14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Aditi's Chapter 18</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="soundBtn" class="glass" aria-pressed="false" aria-label="Sound">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+</button>
+<button id="previewChip" class="glass" hidden>Preview · Exit</button>
+
+<main>
+<section id="lock">
+  <button class="moon" id="moon" aria-label="Sleeping moon"></button>
+  <h1 id="teaser"></h1>
+  <div class="count" role="timer">
+    <div><b id="d">--</b><span>days</span></div><div><b id="h">--</b><span>hours</span></div>
+    <div><b id="m">--</b><span>mins</span></div><div><b id="s">--</b><span>secs</span></div>
+  </div>
+  <p class="soft" id="openNote">Opens 7 December at 12:00 AM IST</p>
+</section>
+
+<section id="ch0" hidden>
+  <button class="moon up" id="moon2" aria-label="Happy moon"></button>
+  <p class="chapter">Chapter 18</p>
+  <h1 id="hbd"></h1>
+  <p class="soft">Tap the sky for more fireworks</p>
+  <button class="btn main" data-next="1">See your cake</button>
+  <button class="btn glass" id="replayFw" hidden>Play fireworks again</button>
+</section>
+
+<section id="ch1" hidden>
+  <h2>Make a wish</h2>
+  <p id="cakeHint" aria-live="polite">Close your eyes and wish for something lovely.</p>
+  <svg id="cakeSvg" viewBox="0 0 360 330" tabindex="0" role="button" aria-label="Birthday cake with 18 candles"></svg>
+  <button class="btn main" id="wishBtn">I made my wish</button>
+  <button class="btn main" data-next="2" hidden>There's a letter for you</button>
+</section>
+
+<section id="ch2" hidden>
+  <h2>A letter for you</h2>
+  <div class="scroll" id="scroll1">
+    <div class="rod"></div>
+    <div class="paper"><div><div class="sheetpaper" id="letter1"></div></div></div>
+    <div class="rod"></div>
+    <button id="seal" aria-label="Break the seal and open the letter">&#9829;&#xFE0E;</button>
+  </div>
+  <p class="soft" id="sealHint">Tap the seal</p>
+  <button class="btn main" data-next="3" hidden>Open Our World</button>
+</section>
+
+<section id="ch3" hidden>
+  <h2>Our World</h2>
+  <div class="book" id="book" tabindex="0" aria-label="Memory journal. Swipe to turn pages."></div>
+  <div class="pager"><button class="glass" id="prev" aria-label="Previous page">&#8249;</button><span id="pageNo" class="soft" aria-live="polite"></span><button class="glass" id="nextPage" aria-label="Next page">&#8250;</button></div>
+  <button class="btn main" data-next="4" hidden>18 little reasons</button>
+</section>
+
+<section id="ch4" hidden>
+  <h2>18 reasons you're the best</h2>
+  <p class="soft" id="reasonCount" aria-live="polite"></p>
+  <div class="balloons" id="notes"></div>
+  <div id="quiver" class="glass" aria-hidden="true"></div>
+  <button class="btn main" data-next="5" hidden>One last letter</button>
+</section>
+
+<section id="ch5" hidden>
+  <h2>For your future</h2>
+  <div class="scroll open written"><div class="rod"></div><div class="paper"><div><div class="sheetpaper" id="letter2"></div></div></div><div class="rod"></div></div>
+  <button class="moon up" id="moon3" aria-label="Happy moon"></button>
+  <h2 id="endLine"></h2>
+  <button class="btn main" data-next="6">One more thing</button>
+</section>
+
+<section id="ch6" hidden>
+  <div id="heartWrap" role="img" aria-label="A heart drawn from the words I love you in 20 languages"><canvas id="heartA"></canvas><canvas id="heartB"></canvas></div>
+  <p class="heartmsg" id="heartMsg">NO MATTER WHICH LANGUAGE I USE,<br>I'LL NEVER HAVE ENOUGH WORDS<br>TO TELL YOU HOW MUCH YOU MEAN TO ME.<br><br>HAPPY 18TH BIRTHDAY, ADITI ❤️</p>
+  <button class="btn glass" id="again">Start from the beginning</button>
+</section>
+</main>
+
+<div id="veil" hidden><div id="card" role="dialog" aria-modal="true" aria-labelledby="cardNo"><div class="grab"></div><p class="date" id="cardNo"></p><p id="cardText"></p><button class="btn main" id="done">Keep it</button></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
